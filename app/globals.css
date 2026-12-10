@@ -58,8 +58,8 @@
   color-scheme: dark;
 
   /* Main surfaces */
-  --background: oklch(0.22 0.008 260);
-  --foreground: oklch(0.94 0.005 260);
+  --foreground: oklch(0.22 0.008 260);
+  --background: oklch(0.94 0.005 260);
 
   --card: oklch(0.26 0.009 260);
   --card-foreground: oklch(0.94 0.005 260);
