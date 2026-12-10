@@ -4,6 +4,7 @@ const nextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  allowedDevOrigins : ['10.80.111.8'],
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
