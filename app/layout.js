@@ -1,28 +1,27 @@
-import { Geist, Geist_Mono } from "next/font/google";
+
+import localFont from "next/font/local";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const bauhaus = localFont({
+  src: "../public/font/Bauhaus.ttf",
+  display: "swap",
+  variable: "--font-bauhaus",
+  weight: "400",
+  style: "normal",
 });
 
 export const metadata = {
-  title: "Hidden Bharat | End to End travel Mate",
-  description: "One Platform which help you going all over india with the bestest experience in the world. Look for amazing and hidden gems of india, visit our side book with us and enjoy your hassle free travel. We will took care of everything.",
+  title: "Hidden Bharat | End to End Travel Mate",
+  description:
+    "One platform to explore India's amazing hidden gems, discover incredible destinations, and enjoy hassle-free travel. Book your next adventure with Hidden Bharat.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en" className={`${bauhaus.variable} h-full antialiased`}>
+      <body className="min-h-full flex flex-col">
+        {children}
+      </body>
     </html>
   );
 }
