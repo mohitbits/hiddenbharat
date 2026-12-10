@@ -1,9 +1,11 @@
 
 import localFont from "next/font/local";
-import "./globals.css";
+import "../globals.css";
+import Header from "@/components/local/Header";
+import Footer from "@/components/local/Footer";
 
 const bauhaus = localFont({
-  src: "../public/font/Bauhaus.ttf",
+  src: "../../public/font/Bauhaus.ttf",
   display: "swap",
   variable: "--font-bauhaus",
   weight: "400",
@@ -20,7 +22,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${bauhaus.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
-        {children}
+        <Header/>
+        <main>
+{children}
+        </main>
+        <Footer/>
       </body>
     </html>
   );
